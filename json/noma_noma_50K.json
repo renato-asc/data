@@ -1,0 +1,275 @@
+{
+  "informacion_producto": {},
+  "condiciones_generales_producto": {},
+  "coberturas": {
+    "asistencia_medica": [
+      {
+        "nombre": "Asistencia médica por accidente",
+        "tipo": "",
+        "valor_bruto": "USD 50.000",
+        "valores": [
+          {
+            "monto": 50000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia médica por enfermedad no preexistente",
+        "tipo": "",
+        "valor_bruto": "USD 50.000",
+        "valores": [
+          {
+            "monto": 50000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia médica por COVID-19",
+        "tipo": "",
+        "valor_bruto": "USD 50.000",
+        "valores": [
+          {
+            "monto": 50000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "equipaje_y_documentos": [
+      {
+        "nombre": "Compensación por daño de equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 50",
+        "valores": [
+          {
+            "monto": 50,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Compensación por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 350",
+        "valores": [
+          {
+            "monto": 350,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Robo o perdida de pasaporte exclusivamente en viaje",
+        "tipo": "",
+        "valor_bruto": "USD 50",
+        "valores": [
+          {
+            "monto": 50,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Orientación en extravío de documentos, equipajes",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "Incluido"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "inconvenientes_de_viaje": [
+      {
+        "nombre": "Gastos por vuelo demorado o cancelado",
+        "tipo": "",
+        "valor_bruto": "EUR/USD 350",
+        "valores": [
+          {
+            "monto": 350,
+            "moneda": "EUR/USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Demora de vuelo = Salas VIP",
+        "tipo": "retraso mayos a 6 horas",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "Incluido"
+          }
+        ],
+        "condiciones": "Aplica para retrasos de más de 6 horas",
+        "codigo_referencia": ""
+      }
+    ],
+    "transporte_y_repatriacion": [
+      {
+        "nombre": "Regreso de acompañante del titular repatriado",
+        "tipo": "TKT Penalty",
+        "valor_bruto": "Penalidad TKT",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Traslado de familiar por hospitalización",
+        "tipo": "TKT en Clase Econ + Hotel",
+        "valor_bruto": "TKT en Clase Econ + Hotel",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Traslado sanitario y/o repatriación sanitaria",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Viaje de regreso por fallecimiento de familiar en 1°",
+        "tipo": "TKT Clase Econ.",
+        "valor_bruto": "TKT Clase Econ.",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "asistencia_legal_y_fianzas": [
+      {
+        "nombre": "Asistencia legal por accidente de tránsito",
+        "tipo": "",
+        "valor_bruto": "USD 8.000",
+        "valores": [
+          {
+            "monto": 8000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Transferencia de fondos para fianza legal",
+        "tipo": "",
+        "valor_bruto": "USD 8.000",
+        "valores": [
+          {
+            "monto": 8000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "seguros_adicionales": [
+      {
+        "nombre": "Garantía por gastos de cancelación multicausa",
+        "tipo": "Multicausa",
+        "valor_bruto": "USD 200",
+        "valores": [
+          {
+            "monto": 200,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Compensación por daño de equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 50",
+        "valores": [
+          {
+            "monto": 50,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Compensación por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 350",
+        "valores": [
+          {
+            "monto": 350,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "servicios_especificos_covid": [
+      {
+        "nombre": "Asistencia médica por COVID-19",
+        "tipo": "",
+        "valor_bruto": "USD 50.000",
+        "valores": [
+          {
+            "monto": 50000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Hotel por cuarentena médica COVID-19 resto del mundo",
+        "tipo": "",
+        "valor_bruto": "USD 1.000",
+        "valores": [
+          {
+            "monto": 1000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Hotel por cuarentena médica COVID-19 Costa Rica",
+        "tipo": "",
+        "valor_bruto": "USD 2.000",
+        "valores": [
+          {
+            "monto": 2000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "proteccion_tecnologia_objetos": [],
+    "asistencia_mascotas": []
+  }
+}

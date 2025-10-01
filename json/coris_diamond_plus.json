@@ -1,0 +1,275 @@
+{
+  "informacion_producto": {},
+  "condiciones_generales_producto": {},
+  "coberturas": {
+    "asistencia_medica": [
+      {
+        "nombre": "Asistencia Médica en caso Accidente",
+        "tipo": "",
+        "valor_bruto": "USD 110.000 (monto global)",
+        "valores": [
+          {
+            "monto": 110000,
+            "moneda": "USD",
+            "tipo": "global"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Asistencia médica en caso de enfermedad",
+        "tipo": "",
+        "valor_bruto": "USD 110.000 (monto global)",
+        "valores": [
+          {
+            "monto": 110000,
+            "moneda": "USD",
+            "tipo": "global"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Asistencia médica por Enfermedad crónica o preexistente",
+        "tipo": "",
+        "valor_bruto": "USD 10.000",
+        "valores": [
+          {
+            "monto": 10000,
+            "moneda": "USD",
+            "tipo": "individual"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Asistencia médica por COVID19",
+        "tipo": "",
+        "valor_bruto": "Incluido en el tope de cobertura de Asistencia Médica",
+        "valores": [],
+        "condiciones": "Incluido en el tope de cobertura de Asistencia Médica"
+      }
+    ],
+    "equipaje_y_documentos": [
+      {
+        "nombre": "Compensación por perdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 1.500",
+        "valores": [
+          {
+            "monto": 1500,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "no aplica transporte terrestre"
+      },
+      {
+        "nombre": "Compensación de gastos de 1era. necesidad por demora entrega equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 600 (6 Hs)",
+        "valores": [
+          {
+            "monto": 600,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "6 Hs"
+      },
+      {
+        "nombre": "Localización y asistencia en caso de extravío de documentos",
+        "tipo": "",
+        "valor_bruto": "Si",
+        "valores": [],
+        "condiciones": ""
+      }
+    ],
+    "inconvenientes_de_viaje": [
+      {
+        "nombre": "Rembolso de gastos de cancelación de viaje",
+        "tipo": "Multicausa",
+        "valor_bruto": "USD 1.000",
+        "valores": [
+          {
+            "monto": 1000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "Hasta 85 años"
+      },
+      {
+        "nombre": "Gastos por vuelo demorado",
+        "valor_bruto": "USD 500",
+        "valores": [
+          {
+            "monto": 500,
+            "moneda": "USD"
+          }
+        ]
+      },
+      {
+        "nombre": "Viaje de regreso anticipado por fallecimiento de un familiar",
+        "valor_bruto": "Tkt Aéreo",
+        "valores": [
+          {
+            "tipo": "Tkt Aéreo",
+            "monto": 0,
+            "moneda": "N/A"
+          }
+        ]
+      },
+      {
+        "nombre": "Regreso Anticipado por Enfermedad o Accidente del Titular",
+        "valor_bruto": "Si",
+        "valores": [
+          {
+            "tipo": "Incluido",
+            "monto": 0,
+            "moneda": "N/A"
+          }
+        ]
+      },
+      {
+        "nombre": "Regreso anticipado por siniestro en domicilio del titular",
+        "valor_bruto": "Tkt Aéreo",
+        "valores": [
+          {
+            "tipo": "Tkt Aéreo",
+            "monto": 0,
+            "moneda": "N/A"
+          }
+        ]
+      }
+    ],
+    "transporte_y_repatriacion": [
+      {
+        "nombre": "Traslado y Gastos de Hotel de un Familiar en caso de Hospitalización",
+        "tipo": "",
+        "valor_bruto": "Tkt Aéreo + Hotel",
+        "valores": [],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Repatriación de restos",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Repatriación y/o traslado Sanitario",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Viaje de regreso anticipado por fallecimiento de un familiar",
+        "tipo": "",
+        "valor_bruto": "Tkt Aéreo",
+        "valores": [],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Regreso Anticipado por Enfermedad o Accidente del Titular",
+        "tipo": "",
+        "valor_bruto": "Si",
+        "valores": [],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Regreso anticipado por siniestro en domicilio del titular",
+        "tipo": "",
+        "valor_bruto": "Tkt Aéreo",
+        "valores": [],
+        "condiciones": ""
+      }
+    ],
+    "asistencia_legal_y_fianzas": [
+      {
+        "nombre": "Asistencia legal por accidente de tránsito",
+        "tipo": "",
+        "valor_bruto": "USD 3.000",
+        "valores": [
+          {
+            "monto": 3000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Transferencia de fondos para fianza penal",
+        "tipo": "",
+        "valor_bruto": "USD 10.000",
+        "valores": [
+          {
+            "monto": 10000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": ""
+      }
+    ],
+    "seguros_adicionales": [
+      {
+        "nombre": "Rembolso de gastos de cancelación de viaje",
+        "tipo": "Multicausa",
+        "valor_bruto": "USD 1.000",
+        "valores": [
+          {
+            "monto": 1000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "Hasta 85 años"
+      },
+      {
+        "nombre": "Transferencia de fondos para fianza penal",
+        "tipo": "",
+        "valor_bruto": "USD 10.000",
+        "valores": [
+          {
+            "monto": 10000,
+            "moneda": "USD"
+          }
+        ]
+      },
+      {
+        "nombre": "Asistencia legal por accidente de tránsito",
+        "tipo": "",
+        "valor_bruto": "USD 3.000",
+        "valores": [
+          {
+            "monto": 3000,
+            "moneda": "USD"
+          }
+        ]
+      }
+    ],
+    "servicios_especificos_covid": [
+      {
+        "nombre": "Asistencia médica por COVID19",
+        "tipo": "",
+        "valor_bruto": "Incluido en el tope de cobertura de Asistencia Médica",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "proteccion_tecnologia_objetos": [
+      {
+        "nombre": "Electrónicos protegidos",
+        "tipo": "excluyente para menores de 14 años",
+        "valor_bruto": "USD 1.400",
+        "valores": [
+          {
+            "monto": 1400,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "excluyente para menores de 14 años"
+      }
+    ],
+    "asistencia_mascotas": []
+  }
+}
