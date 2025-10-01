@@ -1,0 +1,126 @@
+{
+  "informacion_producto": {},
+  "condiciones_generales_producto": {},
+  "coberturas": {
+    "asistencia_medica": [
+      {
+        "nombre": "Asistencia médica en caso de pre-existencia",
+        "tipo": "",
+        "valor_bruto": "INCLUIDO",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "ASISTENCIA MÉDICA POR ACCIDENTE O ENFERMEDAD",
+        "tipo": "",
+        "valor_bruto": "INCLUIDO",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "equipaje_y_documentos": [
+      {
+        "nombre": "Asistencia en caso de extravío de documentos y/o equipaje",
+        "tipo": "",
+        "valor_bruto": "US$100 US$25.000",
+        "valores": [
+          {
+            "monto": 100,
+            "moneda": "USD"
+          },
+          {
+            "monto": 25000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "INCLUIDO",
+        "codigo_referencia": ""
+      }
+    ],
+    "inconvenientes_de_viaje": [],
+    "transporte_y_repatriacion": [
+      {
+        "nombre": "Traslado y repatriación sanitaria",
+        "tipo": "",
+        "valor_bruto": "US$600",
+        "valores": [
+          {
+            "monto": 600,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Repatriación funeraria",
+        "tipo": "",
+        "valor_bruto": "US$600",
+        "valores": [
+          {
+            "monto": 600,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "asistencia_legal_y_fianzas": [
+      {
+        "nombre": "Asistencia legal por accidente de tránsito",
+        "tipo": "",
+        "valor_bruto": "INCLUIDO",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Transferencia de fondos para fianza legal",
+        "tipo": "",
+        "valor_bruto": "US$300",
+        "valores": [
+          {
+            "monto": 300,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "seguros_adicionales": [
+      {
+        "nombre": "Asistencia en caso de extravío de documentos y/o equipaje",
+        "tipo": "",
+        "valor_bruto": "US$100",
+        "valores": [
+          {
+            "monto": 100,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Transferencia de fondos para fianza legal",
+        "tipo": "",
+        "valor_bruto": "US$300",
+        "valores": [
+          {
+            "monto": 300,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "servicios_especificos_covid": [],
+    "proteccion_tecnologia_objetos": [],
+    "asistencia_mascotas": []
+  }
+}

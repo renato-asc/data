@@ -1,0 +1,284 @@
+{
+  "informacion_producto": {},
+  "condiciones_generales_producto": {},
+  "coberturas": {
+    "asistencia_medica": [
+      {
+        "nombre": "Asistencia médica en caso de accidente y/o enfermedad no preexistente",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 60.000",
+        "valores": [
+          {
+            "monto": 60000,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": "incluye Covid",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia médica por enfermedad preexistente o crónica",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 10.000",
+        "valores": [
+          {
+            "monto": 10000,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "equipaje_y_documentos": [
+      {
+        "nombre": "Localización de equipajes",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Compensación por daño de equipaje",
+        "tipo": "",
+        "valor_bruto": "hasta USD/EUR 60",
+        "valores": [
+          {
+            "monto": 60,
+            "moneda": "USD/EUR",
+            "hasta": true
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Compensación por demora en la devolución del equipaje",
+        "tipo": "",
+        "valor_bruto": "hasta USD/EUR 200",
+        "valores": [
+          {
+            "monto": 200,
+            "moneda": "USD/EUR",
+            "hasta": true
+          }
+        ],
+        "condiciones": "Más de 6 horas",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Compensación por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "hasta USD/EUR 1.200",
+        "valores": [
+          {
+            "monto": 1200,
+            "moneda": "USD/EUR",
+            "hasta": true
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia en caso de robo o extravió de documentos",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "inconvenientes_de_viaje": [
+      {
+        "nombre": "Gastos por vuelo demorado o cancelado",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 400",
+        "valores": [
+          {
+            "monto": 400,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Repatriación por quiebra de la compañía aérea",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "Incluido"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Pérdida de vuelo por cualquier motivo",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 80",
+        "valores": [
+          {
+            "monto": 80,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Traslado y gastos de hotel",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 80",
+        "valores": [
+          {
+            "monto": 80,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": ""
+      }
+    ],
+    "transporte_y_repatriacion": [
+      {
+        "nombre": "Traslado sanitario y/o repatriación sanitaria",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD/EUR",
+            "tipo": "Incluido"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Repatriación o traslado funerario",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD/EUR",
+            "tipo": "Incluido"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Traslado de un familiar",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD/EUR",
+            "tipo": "Incluido"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Estadia de un familiar",
+        "tipo": "",
+        "valor_bruto": "hasta USD/EUR 400 (Máximo por día USD/EUR 100)",
+        "valores": [
+          {
+            "monto": 400,
+            "moneda": "USD/EUR",
+            "tipo": "Máximo total"
+          },
+          {
+            "monto": 100,
+            "moneda": "USD/EUR",
+            "tipo": "Máximo por día"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Repatriación por quiebra de la compañía aérea",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD/EUR",
+            "tipo": "Incluido"
+          }
+        ],
+        "condiciones": ""
+      }
+    ],
+    "asistencia_legal_y_fianzas": [
+      {
+        "nombre": "Asistencia legal por accidente de tránsito",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 3.000",
+        "valores": [
+          {
+            "monto": 3000,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Transferencia de fondos para fianza legal en caso de accidente de tránsito",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 3.000",
+        "valores": [
+          {
+            "monto": 3000,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "seguros_adicionales": [
+      {
+        "nombre": "Cancelación multi causa",
+        "tipo": "Multicausa",
+        "valor_bruto": "USD/EUR 300",
+        "valores": [
+          {
+            "monto": 300,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": "Incluye Cancelacion por Covid"
+      },
+      {
+        "nombre": "Monto máximo de cancelación multi causa por evento múltiple",
+        "tipo": "Multicausa",
+        "valor_bruto": "USD/EUR 25.000",
+        "valores": [
+          {
+            "monto": 25000,
+            "moneda": "USD/EUR"
+          }
+        ]
+      }
+    ],
+    "servicios_especificos_covid": [
+      {
+        "nombre": "Asistencia medica en caso de accidente y/o enfermedad no preexistente (incluye Covid)",
+        "valor_bruto": "USD/EUR 60.000",
+        "valores": [
+          {
+            "monto": 60000,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": "Incluye cobertura para Covid-19"
+      }
+    ],
+    "proteccion_tecnologia_objetos": [],
+    "asistencia_mascotas": []
+  }
+}

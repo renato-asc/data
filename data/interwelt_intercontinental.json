@@ -1,0 +1,311 @@
+{
+  "informacion_producto": {},
+  "condiciones_generales_producto": {},
+  "coberturas": {
+    "asistencia_medica": [
+      {
+        "nombre": "Asistencia médica por accidente",
+        "tipo": "",
+        "valor_bruto": "USD 57.000",
+        "valores": [
+          {
+            "monto": 57000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia médica por enfermedad",
+        "tipo": "",
+        "valor_bruto": "USD 57.000",
+        "valores": [
+          {
+            "monto": 57000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia médica por COVID-19 resto del mundo",
+        "tipo": "",
+        "valor_bruto": "USD 57.000",
+        "valores": [
+          {
+            "monto": 57000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Condición médica preexistente, crónica y epidémicas",
+        "tipo": "",
+        "valor_bruto": "USD 700",
+        "valores": [
+          {
+            "monto": 700,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "equipaje_y_documentos": [
+      {
+        "nombre": "Indemnización por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 800",
+        "valores": [
+          {
+            "monto": 800,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Orientación en caso de extravío de documentación y/o equipaje",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "Incluido"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Servicio de Concierge - Pérdida de Pasaporte",
+        "tipo": "",
+        "valor_bruto": "USD 50",
+        "valores": [
+          {
+            "monto": 50,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "inconvenientes_de_viaje": [
+      {
+        "nombre": "Indemnización por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 800",
+        "valores": [
+          {
+            "monto": 800,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Gastos por vuelo demorado (6 Horas)",
+        "tipo": "",
+        "valor_bruto": "USD 300",
+        "valores": [
+          {
+            "monto": 300,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Regreso anticipado por siniestro en el hogar",
+        "tipo": "TKT Clase Econ.",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "Incluido"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Viaje de regreso por fallecimiento de algún familiar",
+        "tipo": "TKT Clase Econ.",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "Incluido"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "transporte_y_repatriacion": [
+      {
+        "nombre": "Repatriación sanitaria",
+        "tipo": "",
+        "valor_bruto": "USD 20.000",
+        "valores": [
+          {
+            "monto": 20000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Repatriación de restos",
+        "tipo": "",
+        "valor_bruto": "USD 20.000",
+        "valores": [
+          {
+            "monto": 20000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Transporte Médico de Emergencia",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "asistencia_legal_y_fianzas": [
+      {
+        "nombre": "Asistencia legal por accidente de tránsito",
+        "tipo": "",
+        "valor_bruto": "USD 3.000",
+        "valores": [
+          {
+            "monto": 3000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Transferencia de fondos para fianza legal",
+        "tipo": "",
+        "valor_bruto": "USD 8.000",
+        "valores": [
+          {
+            "monto": 8000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Orientación Jurídica",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "Incluido"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "seguros_adicionales": [
+      {
+        "nombre": "Indemnización por incapacidad permanente",
+        "tipo": "",
+        "valor_bruto": "",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Indemnización por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 800",
+        "valores": [
+          {
+            "monto": 800,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "servicios_especificos_covid": [
+      {
+        "nombre": "Asistencia médica por COVID-19 resto del mundo",
+        "tipo": "",
+        "valor_bruto": "USD 57.000",
+        "valores": [
+          {
+            "monto": 57000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Hotel por cuarentena médica COVID-19 Costa Rica",
+        "tipo": "",
+        "valor_bruto": "USD 2.000",
+        "valores": [
+          {
+            "monto": 2000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Hotel por cuarentena médica COVID-19 Resto del mundo",
+        "tipo": "",
+        "valor_bruto": "USD 1.000",
+        "valores": [
+          {
+            "monto": 1000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Gastos de cremación y repatriación de restos por COVID-19",
+        "tipo": "",
+        "valor_bruto": "USD 5.000",
+        "valores": [
+          {
+            "monto": 5000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "proteccion_tecnologia_objetos": [],
+    "asistencia_mascotas": []
+  }
+}

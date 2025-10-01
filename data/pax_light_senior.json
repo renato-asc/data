@@ -1,0 +1,280 @@
+{
+  "informacion_producto": {},
+  "condiciones_generales_producto": {},
+  "coberturas": {
+    "asistencia_medica": [
+      {
+        "nombre": "Asistencia medica en caso de accidente y/o enfermedad no preexistente",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 10.000",
+        "valores": [
+          {
+            "monto": 10000,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": "incluye Covid",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia médica por enfermedad preexistente o crónica",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 400",
+        "valores": [
+          {
+            "monto": 400,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Atención por especialistas",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "Incluido"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Medicamentos ambulatorios",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 400",
+        "valores": [
+          {
+            "monto": 400,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Medicamentos en caso de hospitalización",
+        "tipo": "",
+        "valor_bruto": "Incluido en Asistencia médica",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "Incluido"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Odontología de urgencia",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 300",
+        "valores": [
+          {
+            "monto": 300,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": "USD/EUR 75 por pieza",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Protésis y ortesis",
+        "tipo": "",
+        "valor_bruto": "USD/EUR 500",
+        "valores": [
+          {
+            "monto": 500,
+            "moneda": "USD/EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia psicológica",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "Incluido"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "equipaje_y_documentos": [
+      {
+        "nombre": "Localización de equipajes",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD/EUR",
+            "tipo": "Incluido"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Compensación por demora en la devolución del equipaje",
+        "tipo": "",
+        "valor_bruto": "hasta USD/EUR 80",
+        "valores": [
+          {
+            "monto": 80,
+            "moneda": "USD/EUR",
+            "tipo": "Máximo"
+          }
+        ],
+        "condiciones": "Más de 6 horas"
+      },
+      {
+        "nombre": "Compensación por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "hasta USD/EUR 300",
+        "valores": [
+          {
+            "monto": 300,
+            "moneda": "USD/EUR",
+            "tipo": "Máximo"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Asistencia en caso de robo o extravió de documentos",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD/EUR",
+            "tipo": "Incluido"
+          }
+        ],
+        "condiciones": ""
+      }
+    ],
+    "inconvenientes_de_viaje": [
+      {
+        "nombre": "Compensación por demora en la devolución del equipaje",
+        "tipo": "",
+        "valor_bruto": "hasta USD/EUR 80",
+        "valores": [
+          {
+            "monto": 80,
+            "moneda": "USD/EUR",
+            "condicion": "Más de 6 horas"
+          }
+        ],
+        "condiciones": "Más de 6 horas de demora"
+      },
+      {
+        "nombre": "Compensación por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "hasta USD/EUR 300",
+        "valores": [
+          {
+            "monto": 300,
+            "moneda": "USD/EUR"
+          }
+        ]
+      }
+    ],
+    "transporte_y_repatriacion": [
+      {
+        "nombre": "Traslado sanitario y/o repatriación sanitaria",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Repatriación o traslado funerario",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Traslado de un familiar",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Estadia de un familiar",
+        "tipo": "",
+        "valor_bruto": "hasta USD/EUR 400 (Máximo por día USD/EUR 100)",
+        "valores": [
+          {
+            "monto": 400,
+            "moneda": "USD/EUR",
+            "maximo_por_dia": 100
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Regreso anticipado por enfermedad o accidente grave del beneficiario",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Regreso anticipado por fallecimiento de familiar",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Regreso anticipado por siniestro grave en el domicilio",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Repatriación por quiebra de la compañía aérea",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "asistencia_legal_y_fianzas": [],
+    "seguros_adicionales": [],
+    "servicios_especificos_covid": [
+      {
+        "nombre": "Asistencia medica en caso de accidente y/o enfermedad no preexistente (incluye Covid)",
+        "valor_bruto": "USD/EUR 10.000",
+        "valores": [
+          {
+            "monto": 10000,
+            "moneda": "USD/EUR"
+          }
+        ]
+      }
+    ],
+    "proteccion_tecnologia_objetos": [],
+    "asistencia_mascotas": []
+  }
+}

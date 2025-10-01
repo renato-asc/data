@@ -1,0 +1,308 @@
+{
+  "informacion_producto": {},
+  "condiciones_generales_producto": {},
+  "coberturas": {
+    "asistencia_medica": [
+      {
+        "nombre": "Asistencia Médica en caso de COVID-19",
+        "valor_bruto": "USS 5.000",
+        "valores": [
+          {
+            "monto": 5000,
+            "moneda": "USD"
+          }
+        ]
+      },
+      {
+        "nombre": "Asistencia Médica por Enfermedad",
+        "valor_bruto": "€ 40.000",
+        "valores": [
+          {
+            "monto": 40000,
+            "moneda": "EUR"
+          }
+        ]
+      },
+      {
+        "nombre": "Asistencia Médica por Accidente",
+        "valor_bruto": "€ 40.000",
+        "valores": [
+          {
+            "monto": 40000,
+            "moneda": "EUR"
+          }
+        ]
+      },
+      {
+        "nombre": "Asistencia Médica por preexistencias",
+        "valor_bruto": "Atención inicial en caso de urgencia y compensación del cuadro agudo hasta € 1.000",
+        "valores": [
+          {
+            "monto": 1000,
+            "moneda": "EUR"
+          }
+        ]
+      },
+      {
+        "nombre": "Asistencia Médica por Embarazo",
+        "valor_bruto": "Incluido hasta semana 26 de embarazo",
+        "valores": []
+      },
+      {
+        "nombre": "Asistencia Médica por accidentes deportivos",
+        "valor_bruto": "€ 200",
+        "valores": [
+          {
+            "monto": 200,
+            "moneda": "EUR"
+          }
+        ]
+      }
+    ],
+    "equipaje_y_documentos": [
+      {
+        "nombre": "Localización de equipaje",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Gastos por demora de equipaje",
+        "tipo": "",
+        "valor_bruto": "Por más de 48 hs: € 200",
+        "valores": [
+          {
+            "monto": 200,
+            "moneda": "EUR",
+            "condicion": "más de 48 horas"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Compensación por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "€ 1.200 Complementaria en vuelos internacionales",
+        "valores": [
+          {
+            "monto": 1200,
+            "moneda": "EUR",
+            "condicion": "complementaria en vuelos internacionales"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia en caso de extravío de documentos y tarjetas de crédito",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Wallet Assistance",
+        "tipo": "",
+        "valor_bruto": "Reembolso hasta € 50",
+        "valores": [
+          {
+            "monto": 50,
+            "moneda": "EUR",
+            "condicion": "reembolso"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "inconvenientes_de_viaje": [
+      {
+        "nombre": "Reembolso de gastos por vuelo demorado y/o cancelado",
+        "tipo": "",
+        "valor_bruto": "Por más de 6 hs: € 150",
+        "valores": [
+          {
+            "monto": 150,
+            "moneda": "EUR",
+            "condicion": "más de 6 horas"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Compensacion de Gastos por Trip Delay",
+        "tipo": "",
+        "valor_bruto": "Hasta € 50",
+        "valores": [
+          {
+            "monto": 50,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Compensación de gastos por cambios de fechas del viaje",
+        "tipo": "",
+        "valor_bruto": "Penalidad o diferencia de tarifa por cambio de fecha de ticket aéreo: Hasta € 50",
+        "valores": [
+          {
+            "monto": 50,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "Penalidad o diferencia de tarifa por cambio de fecha de ticket aéreo",
+        "codigo_referencia": ""
+      }
+    ],
+    "transporte_y_repatriacion": [
+      {
+        "nombre": "Traslados Sanitarios",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Repatriación Sanitaria por Enfermedad y Accidente",
+        "tipo": "",
+        "valor_bruto": "Incluido dentro del tope (€ 40.000)",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Repatriación Funeraria o Traslado de restos",
+        "tipo": "",
+        "valor_bruto": "Incluido dentro del tope (€ 40.000)",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "asistencia_legal_y_fianzas": [
+      {
+        "nombre": "Adelanto para honorarios de abogados",
+        "tipo": "",
+        "valor_bruto": "USS 5.000",
+        "valores": [
+          {
+            "monto": 5000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Adelanto para fianza",
+        "tipo": "",
+        "valor_bruto": "USS 15.000",
+        "valores": [
+          {
+            "monto": 15000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "seguros_adicionales": [
+      {
+        "nombre": "Seguro de pérdida definitiva y total de equipaje",
+        "tipo": "",
+        "valor_bruto": "No Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Seguro por Cancelación de Viaje",
+        "tipo": "",
+        "valor_bruto": "No Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Seguro por Interrupción de Viaje",
+        "tipo": "",
+        "valor_bruto": "No Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Seguro de Accidentes Personales (Muerte Accidental)",
+        "tipo": "",
+        "valor_bruto": "No incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Modalidad del Seguro de Accidentes Personales",
+        "tipo": "",
+        "valor_bruto": "No Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Seguro por Incapacidad Total y Permanente por accidente en Transporte Público",
+        "tipo": "",
+        "valor_bruto": "No Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Seguro por Compra Protegida",
+        "tipo": "",
+        "valor_bruto": "No incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "servicios_especificos_covid": [
+      {
+        "nombre": "Asistencia Médica en caso de COVID-19",
+        "tipo": "",
+        "valor_bruto": "USS 5.000",
+        "valores": [
+          {
+            "monto": 5000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "proteccion_tecnologia_objetos": [
+      {
+        "nombre": "Alquiler de notebook en caso de robo o rotura",
+        "tipo": "",
+        "valor_bruto": "Hasta € 200",
+        "valores": [
+          {
+            "monto": 200,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "asistencia_mascotas": []
+  }
+}

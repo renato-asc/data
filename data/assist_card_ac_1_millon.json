@@ -1,0 +1,531 @@
+{
+  "informacion_producto": {},
+  "condiciones_generales_producto": {},
+  "coberturas": {
+    "asistencia_medica": [
+      {
+        "nombre": "Asistencia médica en caso de accidente",
+        "tipo": "",
+        "valor_bruto": "USD 1.000.000",
+        "valores": [
+          {
+            "monto": 1000000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "C.4.1.10.1"
+      },
+      {
+        "nombre": "Asistencia médica en caso de enfermedad no preexistente (incluido COVID-19)",
+        "tipo": "",
+        "valor_bruto": "USD 1.000.000",
+        "valores": [
+          {
+            "monto": 1000000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "C.4.1.10.2"
+      },
+      {
+        "nombre": "Atención por especialistas",
+        "tipo": "",
+        "valor_bruto": "Incluido dentro C.4",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "Incluye contacto con el pediatra de cabecera",
+        "codigo_referencia": "C.4.1.2"
+      },
+      {
+        "nombre": "Medicamentos en asistencias ambulatorias",
+        "tipo": "",
+        "valor_bruto": "USD 3.000",
+        "valores": [
+          {
+            "monto": 3000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "C.4.1.5.1"
+      },
+      {
+        "nombre": "Medicamentos en asistencias con hospitalización",
+        "tipo": "",
+        "valor_bruto": "Incluido dentro C.4",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "C.4.1.5.2"
+      },
+      {
+        "nombre": "Odontología de urgencia",
+        "tipo": "",
+        "valor_bruto": "USD 1.000 (USD 300 por pieza)",
+        "valores": [
+          {
+            "monto": 1000,
+            "moneda": "USD"
+          },
+          {
+            "monto": 300,
+            "moneda": "USD",
+            "descripcion": "por pieza"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "C.4.1.6.1"
+      }
+    ],
+    "equipaje_y_documentos": [
+      {
+        "nombre": "Indemnización por demora en la entrega del equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 50 cada 8 horas (máximo USD 300)",
+        "valores": [
+          {
+            "monto": 50,
+            "moneda": "USD",
+            "condicion": "cada 8 horas",
+            "maximo": 300
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Indemnización por extravío del equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 4,500 - USD 40 por kg",
+        "valores": [
+          {
+            "monto": 4500,
+            "moneda": "USD",
+            "condicion": "total",
+            "maximo": 4500
+          },
+          {
+            "monto": 40,
+            "moneda": "USD",
+            "condicion": "por kg",
+            "maximo": 4500
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia en caso de robo o extravío de documentos",
+        "tipo": "",
+        "valor_bruto": "Incluido dentro C.4",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD",
+            "condicion": "incluido",
+            "maximo": 0
+          }
+        ],
+        "condiciones": "Incluido dentro de los servicios generales del producto",
+        "codigo_referencia": "C.4.13"
+      }
+    ],
+    "inconvenientes_de_viaje": [
+      {
+        "nombre": "Diferencia de tarifa por viaje de regreso retrasado o anticipado",
+        "tipo": "",
+        "valor_bruto": "Incluido dentro C.4",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Gastos de hotel por reposo forzoso luego de una hospitalizacion",
+        "tipo": "",
+        "valor_bruto": "Límite diario: USD 180, Máximo total: USD 1,500",
+        "valores": [
+          {
+            "monto": 180,
+            "moneda": "USD",
+            "contexto": "por día"
+          },
+          {
+            "monto": 1500,
+            "moneda": "USD",
+            "contexto": "máximo total"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Regreso anticipado por siniestro grave en el domicilio",
+        "tipo": "",
+        "valor_bruto": "Incluido dentro C.4",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Garantía de cancelación e interrupción de viaje por fuerza mayor",
+        "tipo": "",
+        "valor_bruto": "USD 500",
+        "valores": [
+          {
+            "monto": 500,
+            "moneda": "USD",
+            "contexto": ""
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Monto máximo de cancelación o interrupción por evento múltiple",
+        "tipo": "",
+        "valor_bruto": "USD 25,000",
+        "valores": [
+          {
+            "monto": 25000,
+            "moneda": "USD",
+            "contexto": ""
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Garantía de cancelación e interrupción de viaje por diagnóstico positivo de COVID-19",
+        "tipo": "",
+        "valor_bruto": "USD 1,500",
+        "valores": [
+          {
+            "monto": 1500,
+            "moneda": "USD",
+            "contexto": ""
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Reembolso de gastos adicionales de alimentación y alojamiento por reposo o aislamiento",
+        "tipo": "",
+        "valor_bruto": "USD 100 por día - Hasta USD 1,500 (En Costa Rica forzosos hasta USD 2,000)",
+        "valores": [
+          {
+            "monto": 100,
+            "moneda": "USD",
+            "contexto": "por día"
+          },
+          {
+            "monto": 1500,
+            "moneda": "USD",
+            "contexto": "máximo total"
+          },
+          {
+            "monto": 2000,
+            "moneda": "USD",
+            "contexto": "máximo total en Costa Rica"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Diferencia de tarifa o penalidad por viaje de regreso retrasado o anticipado",
+        "tipo": "",
+        "valor_bruto": "USD 1,000",
+        "valores": [
+          {
+            "monto": 1000,
+            "moneda": "USD",
+            "contexto": ""
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Traslado de un familiar",
+        "tipo": "",
+        "valor_bruto": "USD 1,000",
+        "valores": [
+          {
+            "monto": 1000,
+            "moneda": "USD",
+            "contexto": ""
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Estancia de un familiar",
+        "tipo": "",
+        "valor_bruto": "USD 100 por día - Hasta USD 500",
+        "valores": [
+          {
+            "monto": 100,
+            "moneda": "USD",
+            "contexto": "por día"
+          },
+          {
+            "monto": 500,
+            "moneda": "USD",
+            "contexto": "máximo total"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "transporte_y_repatriacion": [
+      {
+        "nombre": "Traslados Sanitarios",
+        "tipo": "",
+        "valor_bruto": "Incluido dentro C.4",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD",
+            "descripcion": "Incluido en el monto máximo global"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "C.4.3"
+      },
+      {
+        "nombre": "Repatriación Sanitaria",
+        "tipo": "",
+        "valor_bruto": "USD 100,000",
+        "valores": [
+          {
+            "monto": 100000,
+            "moneda": "USD",
+            "descripcion": "Cobertura específica para repatriación sanitaria"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "C.4.4"
+      },
+      {
+        "nombre": "Repatriación o Traslados Funerarios",
+        "tipo": "",
+        "valor_bruto": "USD 100,000",
+        "valores": [
+          {
+            "monto": 100000,
+            "moneda": "USD",
+            "descripcion": "Cobertura específica para repatriación o traslados funerarios"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "C.4.15"
+      }
+    ],
+    "asistencia_legal_y_fianzas": [
+      {
+        "nombre": "Asistencia legal por responsabilidad en un accidente",
+        "tipo": "",
+        "valor_bruto": "USD 10,000",
+        "valores": [
+          {
+            "monto": 10000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Anticipo de fondos para fianzas por responsabilidad en un accidente",
+        "tipo": "",
+        "valor_bruto": "USD 25,000",
+        "valores": [
+          {
+            "monto": 25000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia legal para realizar reclamos a raíz de accidentes",
+        "tipo": "",
+        "valor_bruto": "Incluido dentro C.4",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "Incluido dentro C.4",
+        "codigo_referencia": ""
+      }
+    ],
+    "seguros_adicionales": [
+      {
+        "nombre": "Indemnización por demora en la entrega del equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 50 cada 8 horas (maximo USD 300)",
+        "valores": [
+          {
+            "monto": 50,
+            "moneda": "USD",
+            "condicion": "cada 8 horas",
+            "maximo": 300
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "D.1.3.1(1)"
+      },
+      {
+        "nombre": "Indemnización por extravío del equipaje",
+        "tipo": "",
+        "valor_bruto": "USD 4,500 - USD 40 por kg",
+        "valores": [
+          {
+            "monto": 4500,
+            "moneda": "USD",
+            "condicion": "total"
+          },
+          {
+            "monto": 40,
+            "moneda": "USD",
+            "condicion": "por kg"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "D.1.3.2"
+      },
+      {
+        "nombre": "Seguro de accidentes personales (muerte accidental en transporte público)",
+        "tipo": "",
+        "valor_bruto": "USD 60,000",
+        "valores": [
+          {
+            "monto": 60000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "D.2.2.1"
+      },
+      {
+        "nombre": "Seguro de accidentes personales (invalidez total y permanente)",
+        "tipo": "",
+        "valor_bruto": "USD 50,000",
+        "valores": [
+          {
+            "monto": 50000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "D.3.3"
+      },
+      {
+        "nombre": "Garantía de cancelación e interrupción de viaje por fuerza mayor",
+        "tipo": "",
+        "valor_bruto": "USD 500",
+        "valores": [
+          {
+            "monto": 500,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "D.4.4"
+      },
+      {
+        "nombre": "Monto máximo de cancelación o interrupción por evento múltiple",
+        "tipo": "",
+        "valor_bruto": "USD 25,000",
+        "valores": [
+          {
+            "monto": 25000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": "D.4.5"
+      }
+    ],
+    "servicios_especificos_covid": [
+      {
+        "nombre": "Garantía de cancelación e interrupción de viaje por diagnóstico positivo de COVID-19",
+        "valor_bruto": "USD 1.500",
+        "valores": [
+          {
+            "monto": 1500,
+            "moneda": "USD"
+          }
+        ]
+      },
+      {
+        "nombre": "Reembolso de gastos adicionales de alimentación y alojamiento por reposo o aislamiento",
+        "valor_bruto": "USD 100 por día - Hasta USD 1.500 (En Costa Rica FORZOSOS HASTA USD 2.000)",
+        "valores": [
+          {
+            "monto": 100,
+            "moneda": "USD",
+            "frecuencia": "diaria",
+            "maximo": 1500
+          },
+          {
+            "monto": 2000,
+            "moneda": "USD",
+            "maximo": 2000,
+            "condicion": "En Costa Rica"
+          }
+        ]
+      },
+      {
+        "nombre": "Diferencia de tarifa o penalidad por viaje de regreso retrasado o anticipado",
+        "valor_bruto": "USD 1.000",
+        "valores": [
+          {
+            "monto": 1000,
+            "moneda": "USD"
+          }
+        ]
+      },
+      {
+        "nombre": "Traslado de un familiar",
+        "valor_bruto": "USD 1.000",
+        "valores": [
+          {
+            "monto": 1000,
+            "moneda": "USD"
+          }
+        ]
+      },
+      {
+        "nombre": "Estancia de un familiar",
+        "valor_bruto": "USD 100 por día - Hasta USD 500",
+        "valores": [
+          {
+            "monto": 100,
+            "moneda": "USD",
+            "frecuencia": "diaria",
+            "maximo": 500
+          }
+        ]
+      }
+    ],
+    "proteccion_tecnologia_objetos": [],
+    "asistencia_mascotas": []
+  }
+}

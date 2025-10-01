@@ -1,0 +1,217 @@
+{
+  "informacion_producto": {},
+  "condiciones_generales_producto": {},
+  "coberturas": {
+    "asistencia_medica": [
+      {
+        "nombre": "Asistencia Médica en caso Accidente",
+        "valor_bruto": "USD 18.000 (monto global)",
+        "valores": [
+          {
+            "monto": 18000,
+            "moneda": "USD",
+            "tipo": "global"
+          }
+        ]
+      },
+      {
+        "nombre": "Asistencia médica en caso de enfermedad",
+        "valor_bruto": "USD 18.000 (monto global)",
+        "valores": [
+          {
+            "monto": 18000,
+            "moneda": "USD",
+            "tipo": "global"
+          }
+        ]
+      },
+      {
+        "nombre": "Asistencia médica por Enfermedad crónica o preexistente",
+        "valor_bruto": "USD 250",
+        "valores": [
+          {
+            "monto": 250,
+            "moneda": "USD",
+            "tipo": "individual"
+          }
+        ]
+      },
+      {
+        "nombre": "Asistencia médica por COVID19",
+        "valor_bruto": "Incluido en el tope de cobertura de Asistencia Médica",
+        "valores": [
+          {
+            "monto": 18000,
+            "moneda": "USD",
+            "tipo": "global"
+          }
+        ]
+      }
+    ],
+    "equipaje_y_documentos": [
+      {
+        "nombre": "Localización y asistencia en caso de extravío de documentos",
+        "tipo": "",
+        "valor_bruto": "Si",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Compensación por perdida de equipaje",
+        "tipo": "no aplica transporte terrestre",
+        "valor_bruto": "USD 500",
+        "valores": [
+          {
+            "monto": 500,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "no aplica transporte terrestre",
+        "codigo_referencia": ""
+      }
+    ],
+    "inconvenientes_de_viaje": [
+      {
+        "nombre": "Gastos de reprogramación de vuelo por COVID",
+        "tipo": "",
+        "valor_bruto": "N/A",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Gastos de Hotel por cuarentena médica",
+        "tipo": "",
+        "valor_bruto": "USD 2.000",
+        "valores": [
+          {
+            "monto": 2000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "o el mínimo establecido por autoridad gubernamental en país de destino",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Viaje de regreso anticipado por fallecimiento de un familiar",
+        "tipo": "",
+        "valor_bruto": "Tkt Aéreo",
+        "valores": [
+          {
+            "tipo": "Tkt Aéreo",
+            "moneda": ""
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Regreso Anticipado por Enfermedad o Accidente del Titular",
+        "tipo": "",
+        "valor_bruto": "Tkt Aéreo",
+        "valores": [
+          {
+            "tipo": "Tkt Aéreo",
+            "moneda": ""
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Regreso anticipado por siniestro en domicilio del titular",
+        "tipo": "",
+        "valor_bruto": "Tkt Aéreo",
+        "valores": [
+          {
+            "tipo": "Tkt Aéreo",
+            "moneda": ""
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Compensación por perdida de equipaje",
+        "tipo": "no aplica transporte terrestre",
+        "valor_bruto": "USD 500",
+        "valores": [
+          {
+            "monto": 500,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "transporte_y_repatriacion": [
+      {
+        "nombre": "Repatriación de restos",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD",
+            "tipo": "Incluido"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Repatriación y/o traslado Sanitario",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "USD",
+            "tipo": "Incluido"
+          }
+        ],
+        "condiciones": ""
+      }
+    ],
+    "asistencia_legal_y_fianzas": [
+      {
+        "nombre": "Transferencia de fondos para fianza penal",
+        "tipo": "",
+        "valor_bruto": "USD 1.000",
+        "valores": [
+          {
+            "monto": 1000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": ""
+      },
+      {
+        "nombre": "Asistencia legal por accidente de tránsito",
+        "tipo": "",
+        "valor_bruto": "USD 2.000",
+        "valores": [
+          {
+            "monto": 2000,
+            "moneda": "USD"
+          }
+        ],
+        "condiciones": ""
+      }
+    ],
+    "seguros_adicionales": [],
+    "servicios_especificos_covid": [
+      {
+        "nombre": "Asistencia médica por COVID19",
+        "tipo": "",
+        "valor_bruto": "Incluido en el tope de cobertura de Asistencia Médica",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "proteccion_tecnologia_objetos": [],
+    "asistencia_mascotas": []
+  }
+}

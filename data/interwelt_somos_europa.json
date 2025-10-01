@@ -1,0 +1,332 @@
+{
+  "informacion_producto": {},
+  "condiciones_generales_producto": {},
+  "coberturas": {
+    "asistencia_medica": [
+      {
+        "nombre": "Asistencia médica por accidente",
+        "tipo": "",
+        "valor_bruto": "EUR 30.000,00",
+        "valores": [
+          {
+            "monto": 30000,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia médica por enfermedad",
+        "tipo": "",
+        "valor_bruto": "EUR 30.000,00",
+        "valores": [
+          {
+            "monto": 30000,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia médica por COVID-19 resto del mundo",
+        "tipo": "",
+        "valor_bruto": "EUR 30.000,00",
+        "valores": [
+          {
+            "monto": 30000,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Condición médica preexistente, crónica y epidémicas",
+        "tipo": "",
+        "valor_bruto": "EUR 200,00",
+        "valores": [
+          {
+            "monto": 200,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "equipaje_y_documentos": [
+      {
+        "nombre": "Indemnización por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "EUR 800,00",
+        "valores": [
+          {
+            "monto": 800.0,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Orientación en caso de extravío de documentación y/o equipaje",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [
+          {
+            "monto": 0,
+            "moneda": "Incluido"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Pérdida de pasaporte",
+        "tipo": "",
+        "valor_bruto": "EUR 50,00",
+        "valores": [
+          {
+            "monto": 50.0,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "inconvenientes_de_viaje": [
+      {
+        "nombre": "Indemnización por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "EUR 800,00",
+        "valores": [
+          {
+            "monto": 800.0,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Gastos por vuelo demorado (6 Horas)",
+        "tipo": "",
+        "valor_bruto": "EUR 100,00",
+        "valores": [
+          {
+            "monto": 100.0,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "transporte_y_repatriacion": [
+      {
+        "nombre": "Repatriación sanitaria",
+        "tipo": "",
+        "valor_bruto": "EUR 30.000,00",
+        "valores": [
+          {
+            "monto": 30000,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Repatriación de restos",
+        "tipo": "",
+        "valor_bruto": "EUR 30.000,00",
+        "valores": [
+          {
+            "monto": 30000,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Gastos de cremación y repatriación de restos por COVID-19",
+        "tipo": "",
+        "valor_bruto": "EUR 5.000,00",
+        "valores": [
+          {
+            "monto": 5000,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Transporte Médico de Emergencia",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "asistencia_legal_y_fianzas": [
+      {
+        "nombre": "Asistencia legal por accidente de tránsito",
+        "tipo": "",
+        "valor_bruto": "EUR 3.000,00",
+        "valores": [
+          {
+            "monto": 3000,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Transferencia de fondos para fianza legal",
+        "tipo": "",
+        "valor_bruto": "EUR 6.000,00",
+        "valores": [
+          {
+            "monto": 6000,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Orientación Jurídica",
+        "tipo": "",
+        "valor_bruto": "Incluido",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "seguros_adicionales": [
+      {
+        "nombre": "Indemnización por pérdida de equipaje",
+        "tipo": "",
+        "valor_bruto": "EUR 800,00",
+        "valores": [
+          {
+            "monto": 800.0,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Gastos por vuelo demorado (6 Horas)",
+        "tipo": "",
+        "valor_bruto": "EUR 100,00",
+        "valores": [
+          {
+            "monto": 100.0,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia legal por accidente de tránsito",
+        "tipo": "",
+        "valor_bruto": "EUR 3.000,00",
+        "valores": [
+          {
+            "monto": 3000.0,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Transferencia de fondos para fianza legal",
+        "tipo": "",
+        "valor_bruto": "EUR 6.000,00",
+        "valores": [
+          {
+            "monto": 6000.0,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Transferencia de fondos",
+        "tipo": "",
+        "valor_bruto": "EUR 6.000,00",
+        "valores": [
+          {
+            "monto": 6000.0,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Pérdida de pasaporte",
+        "tipo": "",
+        "valor_bruto": "EUR 50,00",
+        "valores": [
+          {
+            "monto": 50.0,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "servicios_especificos_covid": [
+      {
+        "nombre": "Asistencia médica por COVID-19 resto del mundo",
+        "tipo": "",
+        "valor_bruto": "EUR 30.000,00",
+        "valores": [
+          {
+            "monto": 30000,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Asistencia médica por COVID-19 EEUU y Canadá",
+        "tipo": "",
+        "valor_bruto": "No aplica",
+        "valores": [],
+        "condiciones": "",
+        "codigo_referencia": ""
+      },
+      {
+        "nombre": "Gastos de cremación y repatriación de restos por COVID-19",
+        "tipo": "",
+        "valor_bruto": "EUR 5.000,00",
+        "valores": [
+          {
+            "monto": 5000,
+            "moneda": "EUR"
+          }
+        ],
+        "condiciones": "",
+        "codigo_referencia": ""
+      }
+    ],
+    "proteccion_tecnologia_objetos": [],
+    "asistencia_mascotas": []
+  }
+}
